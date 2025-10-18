@@ -1,0 +1,11 @@
+crasher:
+[[3, 314], [243, 230], [481, 715], [103, 900]]
+Target dimensions: 337 x 567
+
+zone1:
+INFO: Source points: [[253, 258], [659, 132], [1109, 477], [584, 741]]
+INFO: Target dimensions: 506 x 576
+
+zone2:
+INFO: Source points: [[806, 248], [1007, 6], [1826, 216], [1493, 645]]
+INFO: Target dimensions: 428 x 819
